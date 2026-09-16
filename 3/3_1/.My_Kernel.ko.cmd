@@ -1,1 +1,0 @@
-savedcmd_/home/hw/os/LAB3/3/3_1/My_Kernel.ko := ld -r -m elf_x86_64 -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/hw/os/LAB3/3/3_1/My_Kernel.ko /home/hw/os/LAB3/3/3_1/My_Kernel.o /home/hw/os/LAB3/3/3_1/My_Kernel.mod.o
